@@ -1,4 +1,4 @@
-# j9ck 💻  
+# j9ck 💻✋
 computer science + ai + embedded systems  
 
 ---
