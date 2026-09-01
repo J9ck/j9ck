@@ -17,13 +17,13 @@ building web platforms, experimenting with ai models, and researching implantabl
 ## projects  
 
 **90.7 wxin website**  
-- designed + built the full-stack platform for ric’s student-run radio station  
+- designed + built the full-stack platform for RIC’s student-run radio station  
 - implemented ssl, cdn optimization, and live streaming  
 - focused on accessibility + reliability across all devices  
 ✔ stable  
 
 **scg website**  
-- created a digital governance portal for ric’s student government  
+- created a digital governance portal for RIC’s student government  
 - developed content systems, secure browsing, + analytics integration  
 ✔ stable  
 
