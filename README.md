@@ -1,73 +1,29 @@
-# j9ck 💻✋
-computer science + ai + embedded systems  
+# Jack Doyle
 
----
+Software developer focused on applied AI, native iOS, and secure systems.
 
-## about me  
-student focused on merging **hardware**, **software**, and **security** into seamless systems.  
-building web platforms, experimenting with ai models, and researching implantable tech.  
-  
+I'm pursuing a double B.S. in Computer Science and Artificial Intelligence with a Cybersecurity minor at Rhode Island College (May 2027). I build software end to end, from training models and designing interfaces to deployment and maintenance.
 
-**majors:** computer science + artificial intelligence  
-**minor:** cybersecurity  
-**site:** [jgcks.com](https://www.jgcks.com)
+[Portfolio](https://www.jgcks.com) · [LinkedIn](https://www.linkedin.com/in/j9ck) · [App Store](https://apps.apple.com/us/developer/jack-doyle/id1872220985)
 
----
+## Selected work
 
-## projects  
+| Project | What I built |
+| --- | --- |
+| [ASL Live](https://asl.jgcks.com) | Real-time computer vision for ASL fingerspelling and sign recognition. Developing continuous sentence translation for iOS. |
+| [J & S Auditing](https://apps.apple.com/us/app/j-s-auditing/id6837369265) | Native iOS receipt management app, built with Steven Yoc. Scan, organize, and export receipts. |
+| [Cashin'](https://github.com/J9ck/Cashin) | SwiftUI personal finance tracker with local persistence. Published on the App Store. |
+| [Romindr](https://github.com/J9ck/Romindr) | SwiftUI relationship reminder app with offline storage and notifications. Published on the App Store. |
+| [Skills for Rhode Island's Future](https://www.jgcks.com/work/prepareri/) | Workforce data systems, reporting pipelines, and automation using Dataverse, Power BI, Power Automate, and Python. |
+| [Human Embedded Technology](https://github.com/J9ck/human-embedded-technology) | Research and experiments in NFC/RFID, embedded devices, and secure human-device interfaces. |
 
-**90.7 wxin website**  
-- designed + built the full-stack platform for RIC’s student-run radio station  
-- implemented ssl, cdn optimization, and live streaming  
-- focused on accessibility + reliability across all devices  
-✔ stable  
+## Technical focus
 
-**scg website**  
-- created a digital governance portal for RIC’s student government  
-- developed content systems, secure browsing, + analytics integration  
-✔ stable  
+- **Languages:** Python, Swift, Java, C/C++, TypeScript, SQL
+- **AI and computer vision:** PyTorch, MediaPipe, Hugging Face, model evaluation
+- **Engineering:** SwiftUI, React, Git, CI/CD, Linux, macOS
+- **Infrastructure and data:** AWS, Cloudflare, Docker, Microsoft 365, Dataverse, Power BI
 
-**home server infrastructure**  
-- deployed multi-os homelab with ~30tb of storage  
-- supports virtualization, backups, + cybersecurity research  
-✔ prototype  
+Currently working on ASL sentence translation and accessible, privacy-conscious software.
 
-**resume website**  
-- dns-secured, cloud-hosted portfolio for professional + technical use  
-- integrated cdn + analytics for performance monitoring  
-✔ stable  
-
-**roommate to llm**  
-- ai project that modeled my college roommate as a conversational agent  
-- built using open-source llm frameworks  
-░ in dev  
-
-**human-integrated rfid/nfc systems**  
-- self-implanted dangerous things xsiid + next chips for real-world testing  
-- built ios shortcuts + ssh triggers from implants  
-- exploring secure implant authentication + privacy frameworks  
-░ testing  
-
----
-
-## skills  
-
-**programming:** python · java · c++ · swift  
-**web:** react · html · css · google sites · wix  
-**ai/ml:** llm prompting · huggingface · ollama  
-**cybersecurity:** network security · encryption · ethical hacking  
-**tools:**  
-git · docker · vscode · xcode · firebase · aws · cloudflare · proxmark3 · arduino ide · nfc tools
-
----
-
-## focus  
-rfid + nfc microchips for identity, access, and automation.  
-building systems that make human-device interaction more natural + secure.  
-
----
-
-## contact  
-🌐 [jgcks.com](https://www.jgcks.com)  
-💼 [linkedin.com/in/j9ck](https://linkedin.com/in/j9ck)  
-🕸️ [@sta_](https://twitter.com/sta_)  
+For project details, demos, and my resume, visit [jgcks.com](https://www.jgcks.com).
