@@ -19,7 +19,7 @@ I'm a software developer at Rhode Island College, studying Computer Science and 
 <table>
 <tr>
 <td width="50%" valign="top">
-<strong>🤟 <a href="https://asl.jgcks.com">ASL Live</a></strong><br>
+<strong>🤟 <a href="https://www.jgcks.com/work/asl-vision/">ASL Live</a></strong><br>
 Computer vision for real-time ASL fingerspelling and sign recognition. Continuous sentence translation in development.
 <br><sub>PYTORCH · MEDIAPIPE · SWIFT</sub>
 </td>
